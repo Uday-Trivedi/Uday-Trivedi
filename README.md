@@ -1,6 +1,6 @@
 # 💫 About Me:
 **Integrated M.Tech (Software Engineering) @ VIT Chennai** | **AI/ML & Python Backend Engineer**<br><br>Building applied AI systems across **Generative AI, Agentic AI, RAG, NLP, and Deep Learning**, paired with lightweight backends and interfaces.<br><br>- **GenAI & Agents:** Python, LangChain, LangGraph, RAG, LLM Evaluation, Guardrails, MCP<br>- **ML & Deep Learning:** scikit-learn, TensorFlow, PyTorch, CNNs (EfficientNet), NLP<br>- **Backend & Web:** FastAPI, Flask, REST APIs, Streamlit, Vanilla JS<br>- **Achievements:** 3x Hackathon Winner | Smart India Hackathon 2025 (Selected for finals — Top 20 of 800+ teams in internal selection)<br>- **Leadership:** AI/ML Lead @ Nexus Club, VIT Chennai<br>- **Open to:** AI/ML, GenAI, and SWE internship & placement roles — reach out at [udaytrivedi0012@gmail.com](mailto:udaytrivedi0012@gmail.com)
-
+[LinkedIn](https://www.linkedin.com/in/udaytrivedi-2b62a7293).
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/udaytrivedi10) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Uday Trivedi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:udaytrivedi0012@gmail.com) 
